@@ -1,0 +1,9 @@
+class Solution(object):
+    def runningSum(self, nums):
+     
+     a = 0
+     res = []
+     for i in nums:
+      a += i 
+      res.append(a)
+     return res   
